@@ -1,0 +1,55 @@
+{
+	"MAIN": {
+		"text": "CON Welcome to Demo Banking!\n1. Facilities\n9. Exit",
+		"goBack": null,
+		"exit": "9",
+		"options": {
+			"1": "FACILITIES",
+			"9": "EXIT"
+		}
+	},
+	"FACILITIES": {
+		"text": "CON Choose a facility:\n1. Savings Account\n2. Loan Account\n3. Deposits Account\n0. Go Back\n9. Exit",
+		"goBack": "0",
+		"exit": "9",
+		"options": {
+			"1": "SAVINGS",
+			"2": "LOANS",
+			"3": "DEPOSIT",
+			"0": "GOBACK",
+			"9": "EXIT"
+		}
+	},
+	"SAVINGS": {
+		"text": "CON Savings Menu:\n1. View Balance\n0. Go Back\n9. Exit",
+		"goBack": "0",
+		"exit": "9",
+		"options": {
+			"0": "GOBACK",
+			"9": "EXIT",
+			"1": "ACCOUNT_BALANCE"
+		}
+	},
+	"LOANS": {
+		"text": "CON Loans Menu:\n1. Loan Outstanding\n0. Go Back\n9. Exit",
+		"goBack": "0",
+		"exit": "9",
+		"options": {
+			"0": "GOBACK",
+			"9": "EXIT",
+			"1": "ACCOUNT_BALANCE"
+		}
+	},
+	"DEPOSIT": {
+		"text": "CON Deposit Menu:\n1. View Balance\n0. Go Back\n9. Exit",
+		"exit": "9",
+		"options": {
+			"0": "GOBACK",
+			"9": "EXIT",
+			"1": "ACCOUNT_BALANCE"
+		}
+	},
+	"ACCOUNT_BALANCE": {
+		"text": "END Your {type} account - {acc} {balalceOrOutstanding} is {bal}"
+	}
+}
