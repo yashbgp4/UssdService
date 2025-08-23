@@ -23,8 +23,12 @@ public class UssdServiceImpl implements UssdService {
 	@PostConstruct
 	public void init() throws Exception {
 		ObjectMapper mapper = new ObjectMapper();
-		menus = mapper.readValue(new File("src/main/resources/menu.json"), new TypeReference<Map<String, Menu>>() {
-		});
+		try (InputStream inputStream = getClass().getClassLoader().getResourceAsStream("menu.json")) {
+			if (inputStream == null) {
+				throw new FileNotFoundException("menu.json not found in resources!");
+			}
+			menus = mapper.readValue(inputStream, new TypeReference<Map<String, Menu>>() {});
+		}
 	}
 
 	@Override
