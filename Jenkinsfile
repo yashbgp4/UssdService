@@ -53,7 +53,7 @@ pipeline {
             emailext(
                 subject: "✅ SUCCESS: ${env.JOB_NAME} #${env.BUILD_NUMBER}",
                 mimeType: 'text/html',
-                to: 'yash.dipt@rumango.com,m.sakthideveloper@gmail.com',
+                to: 'yashbgp4@gmail.com,m.sakthideveloper@gmail.com',
                 body: """
                 <!DOCTYPE html>
                 <html>
@@ -97,7 +97,7 @@ pipeline {
             emailext(
                 subject: "❌ FAILED: ${env.JOB_NAME} #${env.BUILD_NUMBER}",
                 mimeType: 'text/html',
-                to: 'yash.dipt@rumango.com,m.sakthideveloper@gmail.com',
+                to: 'yashbgp4@gmail.com,m.sakthideveloper@gmail.com',
                 body: """
                 <!DOCTYPE html>
                 <html>
