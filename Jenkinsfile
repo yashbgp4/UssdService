@@ -2,7 +2,7 @@ pipeline {
     agent any
     tools {
         maven 'Maven'
-        jdk 'JDK17'
+        jdk 'jdk17'
     }
     environment {
         APP_NAME     = 'UssdService'
@@ -18,6 +18,7 @@ pipeline {
 
         stage('Build') {
             steps {
+                sh 'java -version'
                 sh 'mvn clean package -DskipTests'
             }
         }
